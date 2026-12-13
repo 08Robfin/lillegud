@@ -1,4 +1,5 @@
 # 🌍 LILLEGUD
+> This project has been discontinued and is no longer actively developed or maintained.
 
 *you are the sky. they are the dust.*
 
